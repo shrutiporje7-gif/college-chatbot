@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SVIT College Chatbot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ece5dd;
+    }
+
+    .chat-container {
+      max-width: 500px;
+      margin: auto;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #efeae2;
+    }
+
+    .header {
+      background: #075e54;
+      color: white;
+      padding: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .chat-box {
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+    }
+
+    .message {
+      max-width: 75%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+      white-space: pre-line;
+    }
+
+    .user {
+      background: #dcf8c6;
+      margin-left: auto;
+      text-align: right;
+    }
+
+    .bot {
+      background: white;
+      margin-right: auto;
+    }
+
+    .input-area {
+      display: flex;
+      padding: 10px;
+      background: #f0f0f0;
+    }
+
+    input {
+      flex: 1;
+      padding: 10px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    button {
+      margin-left: 10px;
+      padding: 10px 15px;
+      border: none;
+      background: #075e54;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0b7d6e;
+    }
+  </style>
+</head>
+<body>
+
+<div class="chat-container">
+  <div class="header">🎓 SVIT College Chatbot</div>
+
+  <div class="chat-box" id="chatBox"></div>
+
+  <div class="input-area">
+    <input type="text" id="message" placeholder="Type your message..." onkeypress="handleKey(event)">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<script>
+function appendMessage(text, sender) {
+  const chatBox = document.getElementById("chatBox");
+  const msgDiv = document.createElement("div");
+  msgDiv.classList.add("message", sender);
+  msgDiv.innerText = text;
+  chatBox.appendChild(msgDiv);
+  chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+function sendMessage() {
+  const input = document.getElementById("message");
+  const msg = input.value.trim();
+
+  if (!msg) return;
+
+  appendMessage(msg, "user");
+  input.value = "";
+
+  fetch("/chat", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ message: msg })
+  })
+  .then(res => res.json())
+  .then(data => {
+    appendMessage(data.response, "bot");
+  })
+  .catch(() => {
+    appendMessage("❌ Error connecting to server", "bot");
+  });
+}
+
+function handleKey(e) {
+  if (e.key === "Enter") {
+    sendMessage();
+  }
+}
+
+// Welcome message
+window.onload = () => {
+  appendMessage("👋 Welcome! Ask me about fees, bus, placement, staff, etc.", "bot");
+};
+</script>
+
+</body>
+</html>

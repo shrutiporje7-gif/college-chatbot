@@ -1,0 +1,578 @@
+{
+  "institute_name": "Sir Visvesvaraya Institute of Technology, Nashik",
+  "academic_year": "2025-26",
+  "contact_info": {
+    "address": "At: Post/Chincholi, Tal: Sinnar, Dist: Nashik - 422102",
+    "phone": "+91-253-230-9000"
+  
+},
+  "academic_calendar": {
+    "1 Jan 2026": [
+      "Orientation program for faculty",
+      "Preparation and Display of Time Table",
+      "Registration of SE students"
+    ],
+    "2 Jan 2026": [
+      "Registration of BE students",
+      "Principal, Dean & HOD Meeting"
+    ],
+    "5 Jan 2026": [
+      "Commencement of Classes for SE & BE",
+      "Aptitude training Program for BE IT",
+      "Workshop on C++ and Java (Computer Department)"
+    ],
+    "14 Jan 2026": [
+      "Student Counseling Meeting"
+    ],
+    "16 Jan 2026": [
+      "Seminar on Chemical Engineering Innovations"
+    ],
+    "20 Jan 2026": [
+      "Workshop on Research Proposal Writing"
+    ],
+    "22 Jan 2026": [
+      "Expert Talk on Deep Learning"
+    ],
+    "23 Jan 2026": [
+      "BE Project Review-I"
+    ],
+    "26 Jan 2026": [
+      "Republic Day (Holiday)"
+    ],
+    "27 Jan 2026": [
+      "Commencement of Classes for FE"
+    ],
+    "29 Jan 2026": [
+      "Expert Talk on Data Science & Big Data"
+    ],
+
+    "10 Feb 2026": [
+      "Expert Talk on Introduction to 5G Technology"
+    ],
+    "11 Feb 2026": [
+      "Expert Talk on Foundations of Data Science"
+    ],
+    "12 Feb 2026": [
+      "Workshop on Employability Skills"
+    ],
+    "16 Feb 2026": [
+      "Annual Social Gathering & Sports Week Start"
+    ],
+
+    "4 Mar 2026": [
+      "Incubation Cell Meeting",
+      "Display Defaulter List"
+    ],
+    "9 Mar 2026": [
+      "INSEM Exam Start (TE & BE)",
+      "Class Test-I (SE)"
+    ],
+    "19 Mar 2026": [
+      "Gudipadwa Holiday"
+    ],
+    "24 Mar 2026": [
+      "National Level Technical Event Start"
+    ],
+
+    "14 Apr 2026": [
+      "Ambedkar Jayanti (Holiday)"
+    ],
+    "15 Apr 2026": [
+      "Issue of Assignment-2"
+    ],
+    "20 Apr 2026": [
+      "Class Test-2 Start"
+    ],
+    "23 Apr 2026": [
+      "Display Mark List of Class Test-2"
+    ],
+
+    "1 May 2026": [
+      "Maharashtra Day (Holiday)"
+    ],
+    "5 May 2026": [
+      "Seminar on Cybersecurity"
+    ],
+    "12 May 2026": [
+      "Class Test-III Start"
+    ],
+    "19 May 2026": [
+      "Conclusion of Classes",
+      "Submission of Lab Manual/Project",
+      "ENDSEM Exams"
+  ]
+},
+"admission_documents": {
+  "title": "Required Documents",
+  "academic_year": "2025-26",
+  "course": "UG (BE)",
+  "documents": [
+    {
+      "sr_no": 1,
+      "document": "CET Scorecard / JEE Scorecard / GATE Scorecard",
+      "required": true
+    },
+    {
+      "sr_no": 2,
+      "document": "CAP Allotment Copy (CAP)",
+      "required": true
+    },
+    {
+      "sr_no": 3,
+      "document": "FC Confirmation Original Copy (CAP)",
+      "required": true
+    },
+    {
+      "sr_no": 5,
+      "document": "10th Mark Sheet",
+      "required": true
+    },
+    {
+      "sr_no": 6,
+      "document": "12th Mark Sheet",
+      "required": true
+    },
+    {
+      "sr_no": 7,
+      "document": "Degree Mark Sheet (MBA)",
+      "required": false
+    },
+    {
+      "sr_no": 8,
+      "document": "Diploma Mark Sheet (Direct Second Year)",
+      "required": true
+    },
+    {
+      "sr_no": 9,
+      "document": "Leaving Certificate / TC",
+      "required": true
+    },
+    {
+      "sr_no": 10,
+      "document": "Nationality Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 11,
+      "document": "Income Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 12,
+      "document": "EWS Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 13,
+      "document": "Domicile Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 14,
+      "document": "Caste Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 15,
+      "document": "Caste Validity Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 16,
+      "document": "Non-Creamy Layer Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 17,
+      "document": "Gap Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 18,
+      "document": "Aadhar Card Xerox",
+      "required": true
+    },
+    {
+      "sr_no": 19,
+      "document": "Bank Passbook Xerox",
+      "required": true
+    },
+    {
+      "sr_no": 20,
+      "document": "Ration Card Xerox",
+      "required": true
+    },
+    {
+      "sr_no": 21,
+      "document": "Migration Certificate",
+      "required": true
+    },
+    {
+      "sr_no": 22,
+      "document": "4 Passport Size Photos",
+      "required": true
+    }
+  ],
+  "note": "All applicable documents must be submitted in Original and Xerox copies."
+
+},
+"college_info": {
+  "name": "Sir Visvesvaraya Institute of Technology",
+  "location": "At: Post/Chincholi, Tal: Sinnar, Dist: Nashik - 422102",
+  "website": "www.pravara.in"
+},
+
+"branches": {
+  "total": 4,
+  "list": [
+    "Computer Engineering",
+    "Information Technology",
+    "E & C",
+    "Chemical Engineering"
+  ]
+},
+"placement_data": {
+    "Chemical Engineering": {
+      "2022-23": {"students": 61, "placements": 48, "internships": 67},
+      "2023-24": {"students": 51, "placements": 39, "internships": 44},
+      "2024-25": {"students": 37, "placements": 34, "internships": 33}
+    },
+    "Computer Engineering": {
+      "2022-23": {"students": 58, "placements": 35, "internships": 71},
+      "2023-24": {"students": 60, "placements": 47, "internships": 71},
+      "2024-25": {"students": 62, "placements": 55, "internships": 58}
+    },
+    "Information Technology": {
+      "2022-23": {"students": 57, "placements": 36, "internships": 73},
+      "2023-24": {"students": 61, "placements": 46, "internships": 71},
+      "2024-25": {"students": 59, "placements": 51, "internships": 63}
+    },
+    "MBA": {
+      "2022-23": {"students": 51, "placements": 35, "internships": 64},
+      "2023-24": {"students": 54, "placements": 28, "internships": 68},
+      "2024-25": {"students": 34, "placements": 16, "internships": 44}
+    },
+    "overall": {
+      "2022-23": {"students": 227, "placements": 154, "internships": 275},
+      "2023-24": {"students": 226, "placements": 160, "internships": 254},
+      "2024-25": {"students": 192, "placements": 156, "internships": 198}
+    }
+  },
+  "library": {
+    "general": {
+      "total_volumes": 29715,
+      "total_titles": 8080,
+      "e_books_titles_volumes": 9703,
+      "national_journals": 73
+    },
+    "facilities": {
+      "reading_area_sq_m": 852,
+      "reading_room_sq_m": 200,
+      "seating_capacity": 160,
+      "library_timing": "9:00 AM to 5:00 PM",
+      "newspapers": 10,
+      "cds": 1414,
+      "students_users": 1370,
+      "staff_users": 94
+    },
+    "department_books": {
+      "Electronics and Communication": 800,
+      "Computer": 900,
+      "Information Technology": 850,
+      "Mechanical": 1000,
+      "Chemical": 700
+    },
+    "pg_departments": {
+      "MBA": {"titles": 460, "volumes": 2177, "national_journals": 12},
+      "ME Mechanical": {"titles": 337, "volumes": 654, "national_journals": 5},
+      "ME Computer": {"titles": 350, "volumes": 615, "national_journals": 6},
+      "ME Ece": {"titles": 250, "volumes": 489, "national_journals": 5},
+      "Literature": {"titles": 35, "volumes": 35, "national_journals": 0}
+    },
+    "e_resources": [
+      "Taylor and Francis Package",
+      "J-GATE for Engineering",
+      "J-GATE for Management",
+      "NDL - National Digital Library"
+    ],
+    "memberships": [
+      "IIT Mumbai",
+      "British Library Pune",
+      "Jaykar Library Pune University",
+      "DELNET"
+    ]
+  },
+  "bus_routes": [
+    {
+      "bus_no": "MH 15 GV 5323",
+      "route": "Bhagur - Varade",
+      "stops": [
+        {"stop": "Bhagur", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Devi Mandir", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Banat Chai", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Camp Phata", "total": 18200, "sem1": 9100, "sem2": 9100},
+        {"stop": "Sansari Naka", "total": 18200, "sem1": 9100, "sem2": 9100},
+        {"stop": "Bhatia College", "total": 17000, "sem1": 8500, "sem2": 8500},
+        {"stop": "Saubhagya Nagar", "total": 16800, "sem1": 8400, "sem2": 8400},
+        {"stop": "Vihitgaon", "total": 16600, "sem1": 8300, "sem2": 8300},
+        {"stop": "Devaligaon", "total": 16400, "sem1": 8200, "sem2": 8200},
+        {"stop": "Anuradha Taki", "total": 16400, "sem1": 8200, "sem2": 8200},
+        {"stop": "Jaibhavani Road", "total": 16400, "sem1": 8200, "sem2": 8200},
+        {"stop": "Jetvan Nagar", "total": 15000, "sem1": 7500, "sem2": 7500},
+        {"stop": "Mhasoba Mandir", "total": 15000, "sem1": 7500, "sem2": 7500},
+        {"stop": "Dattmandir", "total": 13800, "sem1": 6900, "sem2": 6900},
+        {"stop": "Chehedi", "total": 11400, "sem1": 5700, "sem2": 5700},
+        {"stop": "Fulenagar", "total": 10600, "sem1": 5300, "sem2": 5300},
+        {"stop": "Palse", "total": 9400, "sem1": 4700, "sem2": 4700},
+        {"stop": "Chincholi Phata", "total": 5000, "sem1": 2500, "sem2": 2500}
+      ]
+    },
+    {
+      "bus_no": "MH 15 GV 4396",
+      "route": "Jatra Hotel - Jail Road",
+      "stops": [
+        {"stop": "Jatra Hotel", "total": 20000, "sem1": 10000, "sem2": 10000},
+        {"stop": "Dhatrak Phata", "total": 19800, "sem1": 9900, "sem2": 9900},
+        {"stop": "Rasbhari College", "total": 19600, "sem1": 9800, "sem2": 9800},
+        {"stop": "RTO Corner", "total": 19000, "sem1": 9500, "sem2": 9500},
+        {"stop": "RTO Office", "total": 19000, "sem1": 9500, "sem2": 9500},
+        {"stop": "Peth Naka", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Nimani", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Panchavati Depo", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Adgaon Naka", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Nandur Naka", "total": 16400, "sem1": 8200, "sem2": 8200},
+        {"stop": "Dasak", "total": 15200, "sem1": 7600, "sem2": 7600},
+        {"stop": "Sailani Baba", "total": 14600, "sem1": 7300, "sem2": 7300},
+        {"stop": "N. Bapu Nagar", "total": 14600, "sem1": 7300, "sem2": 7300},
+        {"stop": "Shivaji Nagar", "total": 14400, "sem1": 7200, "sem2": 7200},
+        {"stop": "Water Tank", "total": 14400, "sem1": 7200, "sem2": 7200},
+        {"stop": "Bhimnagar", "total": 14400, "sem1": 7200, "sem2": 7200},
+        {"stop": "Nashik Road", "total": 13800, "sem1": 6900, "sem2": 6900},
+        {"stop": "Trimurti Chowk", "total": 19600, "sem1": 9800, "sem2": 9800}
+      ]
+    },
+    {
+      "bus_no": "MH 15 GV 5322",
+      "route": "Kanadimala - Sinnar",
+      "stops": [
+        {"stop": "Kanadi Mala", "total": 11600, "sem1": 5800, "sem2": 5800},
+        {"stop": "Vijay Nagar Sinnar", "total": 10400, "sem1": 5200, "sem2": 5200},
+        {"stop": "Gangaves", "total": 10000, "sem1": 5000, "sem2": 5000},
+        {"stop": "Ugale Lawns", "total": 9800, "sem1": 4900, "sem2": 4900},
+        {"stop": "ITI Road", "total": 9400, "sem1": 4700, "sem2": 4700},
+        {"stop": "Devi Mandir Sinnar", "total": 9400, "sem1": 4700, "sem2": 4700},
+        {"stop": "Garden Misal", "total": 9400, "sem1": 4700, "sem2": 4700},
+        {"stop": "Adava Phata", "total": 9200, "sem1": 4600, "sem2": 4600}
+      ]
+    },
+    {
+      "bus_no": "MH 15 JC 1964",
+      "route": "Sangamner",
+      "stops": [
+        {"stop": "Sangamner Bus Stand", "total": 19600, "sem1": 9800, "sem2": 9800},
+        {"stop": "Parivar Kirana", "total": 19600, "sem1": 9800, "sem2": 9800},
+        {"stop": "Orange Corner", "total": 19600, "sem1": 9800, "sem2": 9800},
+        {"stop": "Ghulewadi Phata", "total": 18800, "sem1": 9400, "sem2": 9400},
+        {"stop": "SMBT Hospital", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Amrutvahini College", "total": 18600, "sem1": 9300, "sem2": 9300},
+        {"stop": "Saikhedi Phata", "total": 17400, "sem1": 8700, "sem2": 8700},
+        {"stop": "Nandur Shingote", "total": 14600, "sem1": 7300, "sem2": 7300},
+        {"stop": "Malwadi", "total": 12200, "sem1": 6100, "sem2": 6100}
+      ]
+    },
+    {
+      "bus_no": "MH 15 JC 1966",
+      "route": "Loni",
+      "stops": [
+        {"stop": "Loni Bus Stand", "total": 25400, "sem1": 12700, "sem2": 12700},
+        {"stop": "Gogalgaon", "total": 24200, "sem1": 12100, "sem2": 12100},
+        {"stop": "Lohare", "total": 23600, "sem1": 11800, "sem2": 11800},
+        {"stop": "Kasare", "total": 22000, "sem1": 11000, "sem2": 11000},
+        {"stop": "Jambhulwadi Phata", "total": 21000, "sem1": 10500, "sem2": 10500},
+        {"stop": "Warzadi", "total": 20600, "sem1": 10300, "sem2": 10300},
+        {"stop": "Talegaon", "total": 19600, "sem1": 9800, "sem2": 9800},
+        {"stop": "Nannaj", "total": 18000, "sem1": 9000, "sem2": 9000},
+        {"stop": "Pimple", "total": 17400, "sem1": 8700, "sem2": 8700},
+        {"stop": "Khopdi", "total": 15400, "sem1": 7700, "sem2": 7700}
+      ]
+    }
+  ],
+  "Staff": {
+    "Chemical": [
+      {"Name":"Dr. Ganesh Bhausaheb Shinde","Designation":"Associate Professor","Mobile":"7588005338"},
+      {"Name":"Dr. Dipak Karbhari Chandre","Designation":"Assistant Professor","Mobile":"9423068528"},
+      {"Name":"Dr. Mahendra Venkanna Guddad","Designation":"Assistant Professor","Mobile":"9881396844"},
+      {"Name":"Mr. Rahul Dilip Patil","Designation":"Assistant Professor","Mobile":"8805473737"},
+      {"Name":"Mr. Sushant Subhash Kurhe","Designation":"Assistant Professor","Mobile":"9503523408"},
+      {"Name":"Mrs. Mohini Vijay Waje","Designation":"Assistant Professor","Mobile":"9527419015"},
+      {"Name":"Dr. Shraddha Vilas Nikam","Designation":"Assistant Professor","Mobile":"9420891728"}
+    ],
+    "Information Technology": [
+      {"Name":"Mr. Rishikesh Shantaram Bhalerao","Designation":"Assistant Professor","Mobile":"9561508626"},
+      {"Name":"Mrs. Shital Sandeep Patil","Designation":"Assistant Professor","Mobile":"9404121793"},
+      {"Name":"Mrs. Archana Raju Ghuge","Designation":"Assistant Professor","Mobile":"9130016577"},
+      {"Name":"Dr. Rahul Maruti Dhokane","Designation":"Assistant Professor","Mobile":"9762912033"},
+      {"Name":"Mr. Satish Changdev Cholake","Designation":"Assistant Professor","Mobile":"9356639720"},
+      {"Name":"Mrs. Suvarna Laxman Ghogare","Designation":"Assistant Professor","Mobile":"9579889262"},
+      {"Name":"Ms. Anjali Rahul Londhe","Designation":"Assistant Professor","Mobile":"7038494937"},
+      {"Name":"Ms. Pragati Kailas Ghayvate","Designation":"Assistant Professor","Mobile":"7038399839"}
+    ],
+    "Computer": [
+      {"Name":"Mr. Sharad Maruti Rokade","Designation":"Assistant Professor","Mobile":"8329239001"},
+      {"Name":"Mrs. Sonali Tukaram Benke","Designation":"Assistant Professor","Mobile":"9623580695"},
+      {"Name":"Mrs. Suvarna Sujit Wakchaure","Designation":"Assistant Professor","Mobile":"9561845107"},
+      {"Name":"Mrs. Pallavi Akshay Pathare","Designation":"Assistant Professor","Mobile":"9145662488"},
+      {"Name":"Ms. Priyanka Bharat Khandekar","Designation":"Assistant Professor","Mobile":"9373774117"},
+      {"Name":"Ms. Priyanka Madhav Achat","Designation":"Assistant Professor","Mobile":"9322044080"},
+      {"Name":"Dr. Prerna Nilesh Khairnar","Designation":"Assistant Professor","Mobile":"9730583938"}
+    ],
+    "E & C": [
+      {"Name":"Dr. Rana Shantaram Mahajan","Designation":"Assistant Professor","Mobile":"9096339024"},
+      {"Name":"Mrs. Archana Arvind Hatkar","Designation":"Assistant Professor","Mobile":"7875850808"},
+      {"Name":"Mr. Liladhar Prakash Bhamare","Designation":"Assistant Professor","Mobile":"9404565473"},
+      {"Name":"Dr. Prerna Nilesh Khairnar","Designation":"Assistant Professor","Mobile":"9730583938"},
+      {"Name":"Dr. Trupti Kaishiram Wabale","Designation":"Assistant Professor","Mobile":"9673950667"},
+      {"Name":"Mr. Prashant Sudhakar Bibwe","Designation":"Assistant Professor","Mobile":"9158426219"}
+    ],
+    "MBA": [
+      {"Name":"Dr. Amol Padmakar Kare","Designation":"Assistant Professor","Mobile":"9822875337"},
+      {"Name":"Mr. Sanjay Navnath Vikhe","Designation":"Assistant Professor","Mobile":"9075976007"},
+      {"Name":"Dr. Rahul Mangilal Bhandari","Designation":"Assistant Professor","Mobile":"9881330695"},
+      {"Name":"Dr. Visakha Abhay Gaidhani","Designation":"Assistant Professor","Mobile":"9545453459"},
+      {"Name":"Dr. Viresh Bhanudas Parkhe","Designation":"Assistant Professor","Mobile":"9422704516"}
+    ],
+    "First Year": [
+      {"Name":"Dr. Kailas Pandharinath Tambe","Designation":"Assistant Professor","Mobile":"9765483928"},
+      {"Name":"Mrs. Prajakta Ganesh Borde","Designation":"Assistant Professor","Mobile":"9765142426"},
+      {"Name":"Dr. Seema Ramchandra Bhosle","Designation":"Assistant Professor","Mobile":"9158099478"},
+      {"Name":"Mrs. Shital Govind Bhand","Designation":"Assistant Professor","Mobile":"9552220316"},
+      {"Name":"Mrs. Prajakta Ramesh Gaikwad","Designation":"Assistant Professor","Mobile":"9604488865"},
+      {"Name":"Mrs. Varsha Kashinath Gudadhe","Designation":"Assistant Professor","Mobile":"9657804602"},
+      {"Name":"Mr. Prashant Dnyaneshwar Dhamankar","Designation":"Assistant Professor","Mobile":"9765425800"}
+    ]
+  },
+  "hods": {
+    "Chemical": {"Name": "Dr. Ganesh Bhausaheb Shinde", "Mobile": "7588005338"},
+    "Computer": {"Name": "Mr. Sharad Maruti Rokade", "Mobile": "8329239001"},
+    "Information Technology": {"Name": "Dr. Pratibha Vivekananda Kashid", "Mobile":"9422935610"},
+    "E & C": {"Name": "Dr. Rana Shantaram Mahajan", "Mobile": "9096339024"},
+    "MBA": {"Name": "Dr. Amol Padmakar Kare", "Mobile": "9822875337"},
+    "First Year": {"Name": "Dr. Kailas Pandharinath Tambe", "Mobile": "9765483928"}
+  },
+  "student_count": {
+    "Chemical": 249,
+    "Computer": 281,
+    "Information Technology": 273,
+    "E & C": 202,
+    "First Year": 251,
+    "overall_total": 1005
+  },
+  
+  "fees_data": {
+  "institute": "Sir Visvesvaraya Institute of Technology, Nashik",
+  "fee_structure_year": "2025-26",
+  "fees": [
+    {
+      "sr_no": 1,
+      "details": "Tuition Fees",
+      "UG_BE": 79017,
+      "Direct_second": 79017
+    },
+    {
+      "sr_no": 2,
+      "details": "Development Fees",
+      "UG_BE": 9483,
+      "Direct_second": 9483
+    },
+    {
+      "sr_no": 3,
+      "details": "University Fees",
+      "UG_BE": 616,
+      "Direct_second": 616
+    },
+    {
+      "sr_no": 4,
+      "details": "Student Insurance",
+      "UG_BE": 655,
+      "Direct_second": 424
+    },
+    {
+      "sr_no": 5,
+      "details": "Caution Money Deposit (Refundable)",
+      "UG_BE": 2000,
+      "Direct_second": 2000
+    },
+    {
+      "sr_no": 6,
+      "details": "Eligibility Fee",
+      "UG_BE": 600,
+      "Direct_second": 600
+    },
+    {
+      "sr_no": 7,
+      "details": "Eligibility Form Fee",
+      "UG_BE": 50,
+      "Direct_second": 50
+    },
+    {
+      "sr_no": 8,
+      "details": "Total Fees (Open Category)",
+      "UG_BE": 92421,
+      "Direct_second": 92190
+    },
+    {
+      "sr_no": 9,
+      "details": "Total Fees (OBC/EBC/EWS Boys)",
+      "UG_BE": 52912.5,
+      "Direct_second": 52681.5
+    },
+    {
+      "sr_no": 10,
+      "details": "Total Fees (Girls / TFWS / Income < 8L)",
+      "UG_BE": 13404,
+      "Direct_second": 13173
+    },
+    {
+      "sr_no": 11,
+      "details": "Total Fees (SC/ST Category)",
+      "UG_BE": 3921,
+      "Direct_second": 3690
+    },
+    {
+      "sr_no": 12,
+      "details": "Hostel Fee",
+      "UG_BE": 20000,
+      "Direct_second": null
+    },
+    {
+      "sr_no": 13,
+      "details": "Mess Fee",
+      "UG_BE": 29000,
+      "Direct_second": null
+    },
+    {
+      "sr_no": 14,
+      "details": "Hostel Deposit",
+      "UG_BE": 2000,
+      "Direct_second": null
+    }
+  ]
+
+},
+  "faq": {
+  "hostel available": "Yes, hostel facility is available.",
+  "college timing": "College timing is 9 AM to 5 PM.",
+  "uniform": "Uniform is compulsory.",
+  "bus available": "Yes, bus facility is available.",
+  "bus routes": "We have bus routes covering Bhagur, Jatra Hotel, Kanadimala, Sangamner, and Loni.",
+  "library": "Our library has a vast collection of books, e-resources, and memberships with renowned libraries.",
+  "placements": "We have a strong placement record with top companies recruiting our students.",
+  "admission process": "Admissions are based on CET/JEE/GATE scores and CAP allotment.",
+  "contact": "For any queries, please contact us at +91-253-230-9000 or visit our website www.pravara.in.",
+  "how many labs are there in chemical engineering?": "There are 5 labs in the Chemical Engineering department.",
+  "how many labs are there in computer engineering?": "There are 6 labs in the Computer Engineering department.",
+  "how many labs are there in information technology?": "There are 5 labs in the Information Technology department.",
+  "how many labs are there in electronics and communication?": "There are 6 labs in the Electronics and Communication department."
+  
+}
+}
