@@ -1,6 +1,4 @@
 flask
-mysql-connector-python
-google-generativeai
-
-
-
+fuzzywuzzy
+python-Levenshtein
+gunicorn
