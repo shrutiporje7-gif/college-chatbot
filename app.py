@@ -56,6 +56,24 @@ You can ask:
 • Admission documents
 """
 
+    # -------- COLLEGE INFO --------
+    if "college" in msg or "name of college" in msg or "institute" in msg:
+
+        institute_name = data["institute_name"]
+
+        address = data["contact_info"]["address"]
+
+        phone = data["contact_info"]["phone"]
+
+        return format_response(
+            "Institute Information",
+            [
+                f"Name: {institute_name}",
+                f"Address: {address}",
+                f"Phone: {phone}"
+            ]
+        )
+
     # -------- BUS --------
     if "bus" in msg:
         for bus in data["bus_routes"]:
@@ -215,7 +233,7 @@ You can ask:
             items.append(f"{dept}: {count}")
         return format_response("Student Count", items)
 
-    # -------- ADMISSION DOCUMENTS (SMART) --------
+    # -------- ADMISSION DOCUMENTS --------
     if "document" in msg or "admission" in msg:
         docs = data["admission_documents"]["documents"]
 
@@ -226,6 +244,7 @@ You can ask:
             return f"📌 Last Document\n• {docs[-1]['document']}"
 
         range_match = re.search(r'(\d+)\s*(to|-)\s*(\d+)', msg)
+
         if range_match:
             start = int(range_match.group(1))
             end = int(range_match.group(3))
@@ -238,27 +257,34 @@ You can ask:
             return format_response(f"Documents {start} to {end}", items)
 
         number = re.search(r'\d+', msg)
+
         if number:
             num = int(number.group())
+
             for d in docs:
                 if d["sr_no"] == num:
                     return f"📌 Document {num}\n• {d['document']}"
+
             return "❌ Document number not found."
 
         if "important" in msg:
             keywords = ["scorecard", "mark", "certificate", "aadhar"]
+
             items = [
                 f"{d['sr_no']}. {d['document']}"
                 for d in docs
                 if any(k in d["document"].lower() for k in keywords)
             ]
+
             return format_response("Important Documents", items)
 
         items = [f"{d['sr_no']}. {d['document']}" for d in docs]
+
         return format_response("Documents Required", items)
 
     # -------- FAQ --------
     faq = data.get("faq", {})
+
     for question, answer in faq.items():
         if question in msg:
             return format_response("FAQ", [answer])
