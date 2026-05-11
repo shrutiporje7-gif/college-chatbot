@@ -6,6 +6,11 @@
     "phone": "+91-253-230-9000"
   
 },
+
+  "principal_info": {
+    "name": "Dr. Sarang S. Pande",
+    "contact": "9423787452"
+},
   "academic_calendar": {
     "1 Jan 2026": [
       "Orientation program for faculty",
@@ -562,13 +567,13 @@
   "faq": {
   "hostel available": "Yes, hostel facility is available.",
   "college timing": "College timing is 9 AM to 5 PM.",
-  "uniform": "Uniform is compulsory.",
+  "uniform for college": "Uniform is compulsory.",
   "bus available": "Yes, bus facility is available.",
   "bus routes": "We have bus routes covering Bhagur, Jatra Hotel, Kanadimala, Sangamner, and Loni.",
   "library": "Our library has a vast collection of books, e-resources, and memberships with renowned libraries.",
   "placements": "We have a strong placement record with top companies recruiting our students.",
   "admission process": "Admissions are based on CET/JEE/GATE scores and CAP allotment.",
-  "contact": "For any queries, please contact us at +91-253-230-9000 or visit our website www.pravara.in.",
+  "contact for any query": "For any queries, please contact us at +91-253-230-9000 or visit our website www.pravara.in.",
   "how many labs are there in chemical engineering?": "There are 5 labs in the Chemical Engineering department.",
   "how many labs are there in computer engineering?": "There are 6 labs in the Computer Engineering department.",
   "how many labs are there in information technology?": "There are 5 labs in the Information Technology department.",

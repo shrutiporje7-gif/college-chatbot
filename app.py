@@ -5,12 +5,12 @@ import re
 
 app = Flask(__name__)
 
-# -------- LOAD DATA --------
+
 with open("data.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 
-# -------- MATCH FUNCTION --------
+
 def best_match(query, choices, threshold=60):
     result = process.extractOne(query, choices)
     if result:
@@ -20,7 +20,7 @@ def best_match(query, choices, threshold=60):
     return None
 
 
-# -------- FORMAT RESPONSE --------
+
 def format_response(title, items):
     response = f"📌 {title}\n"
     for i in items:
@@ -28,21 +28,21 @@ def format_response(title, items):
     return response
 
 
-# -------- CHATBOT LOGIC --------
+
 def get_answer(message):
     if not message:
         return "⚠️ Please enter a valid question."
 
     msg = message.lower().strip()
 
-    # Normalization
+    
     msg = msg.replace("ece", "e & c")
     msg = msg.replace("comp", "computer")
     msg = msg.replace("placeement", "placement")
     msg = msg.replace("rd", "road")
     msg = msg.replace("nashik rd", "nashik road")
 
-    # -------- GREETING --------
+    
     if any(greet in msg for greet in ["hi", "hello", "hey", "hii"]):
         return """👋 Welcome to SVIT Chatbot!
 
@@ -56,7 +56,7 @@ You can ask:
 • Admission documents
 """
 
-    # -------- COLLEGE INFO --------
+   
     if "college" in msg or "name of college" in msg or "institute" in msg:
 
         institute_name = data["institute_name"]
@@ -73,8 +73,20 @@ You can ask:
                 f"Phone: {phone}"
             ]
         )
+        
+    if "principal" in msg:
 
-    # -------- BUS --------
+        principal = data["principal_info"]
+
+        return format_response(
+            "Principal Information",
+            [
+                f"Name: {principal['name']}",
+                f"Contact: {principal['contact']}"
+            ]
+        )
+
+    
     if "bus" in msg:
         for bus in data["bus_routes"]:
             route = bus["route"].lower()
@@ -104,7 +116,7 @@ You can ask:
 
         return "❌ No bus found."
 
-    # -------- PLACEMENT --------
+    
     if "placement" in msg:
         dept_map = {
             "computer": "Computer Engineering",
@@ -143,7 +155,7 @@ You can ask:
             )
         return format_response("Overall Placement", items)
 
-    # -------- BRANCH --------
+   
     if "branch" in msg or "department" in msg:
         branches = data["branches"]["list"]
 
@@ -159,7 +171,7 @@ You can ask:
 
         return format_response("Available Branches", branches)
 
-    # -------- STAFF / HOD --------
+    
     if "staff" in msg or "hod" in msg:
         dept_map = {
             "computer": "Computer",
@@ -193,7 +205,7 @@ You can ask:
 
         return "❌ Department not found."
 
-    # -------- EVENTS --------
+    
     if "date" in msg or "event" in msg or "exam" in msg:
         calendar = data["academic_calendar"]
 
@@ -209,14 +221,14 @@ You can ask:
                         items.append(f"{date} → {e}")
             return format_response("Exam Schedule", items)
 
-    # -------- FEES --------
+    
     if "fees" in msg:
         items = []
         for f in data["fees_data"]["fees"]:
             items.append(f"{f['details']} → ₹{f['UG_BE']}")
         return format_response("Fees", items)
 
-    # -------- LIBRARY --------
+    
     if "library" in msg:
         lib = data["library"]
         return format_response("Library Info", [
@@ -226,14 +238,14 @@ You can ask:
             f"Seating: {lib['facilities']['seating_capacity']}"
         ])
 
-    # -------- STUDENT COUNT --------
+   
     if "student" in msg:
         items = []
         for dept, count in data["student_count"].items():
             items.append(f"{dept}: {count}")
         return format_response("Student Count", items)
 
-    # -------- ADMISSION DOCUMENTS --------
+    
     if "document" in msg or "admission" in msg:
         docs = data["admission_documents"]["documents"]
 
@@ -282,17 +294,92 @@ You can ask:
 
         return format_response("Documents Required", items)
 
-    # -------- FAQ --------
+   
+        
+       
     faq = data.get("faq", {})
 
+   
     for question, answer in faq.items():
-        if question in msg:
+
+        if question.lower() in msg:
             return format_response("FAQ", [answer])
 
+  
+    if "lab" in msg or "labs" in msg:
+
+        if (
+            "chemical" in msg or
+            "chemical engg" in msg or
+            "chemical engineering" in msg
+        ):
+            return format_response(
+                "FAQ",
+                ["There are 5 labs in the Chemical Engineering department."]
+            )
+
+        if (
+            "computer" in msg or
+            "computer engg" in msg or
+            "computer engineering" in msg
+        ):
+            return format_response(
+                "FAQ",
+                ["There are 6 labs in the Computer Engineering department."]
+            )
+
+        if (
+            "it" in msg or
+            "information technology" in msg
+        ):
+            return format_response(
+                "FAQ",
+                ["There are 5 labs in the Information Technology department."]
+            )
+
+        if (
+            "ece" in msg or
+            "e & c" in msg or
+            "electronics" in msg
+        ):
+            return format_response(
+                "FAQ",
+                ["There are 6 labs in the Electronics and Communication department."]
+            )
+
+    # Uniform FAQ
+    if "uniform" in msg:
+        return format_response(
+            "FAQ",
+            ["Uniform is compulsory."]
+        )
+
+    # Hostel FAQ
+    if "hostel" in msg:
+        return format_response(
+            "FAQ",
+            ["Yes, hostel facility is available."]
+        )
+
+    # Contact FAQ
+    if "contact" in msg:
+        return format_response(
+            "FAQ",
+            ["Phone: +91-253-230-9000"]
+        )
+
+    # Fuzzy Match
+    faq_match = best_match(msg, faq.keys())
+
+    if faq_match:
+        return format_response(
+            "FAQ",
+            [faq[faq_match]]
+        )
     return "🤖 Sorry, I didn't understand. Try asking about bus, placement, staff, fees, or events."
 
 
-# -------- ROUTES --------
+
 @app.route("/")
 def home():
     return render_template("index.html")
@@ -305,7 +392,7 @@ def chat():
     return jsonify({"response": reply})
 
 
-# -------- API ROUTE --------
+
 @app.route("/api/chat", methods=["POST"])
 def chat_api():
     try:
